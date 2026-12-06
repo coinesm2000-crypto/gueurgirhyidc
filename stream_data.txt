@@ -3,10 +3,10 @@ hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=s
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#@@bored_vpn
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#@EXPRESSVPN_420
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#@v2ray_phoenix
-hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obfs=salamander&obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&insecure=0&sni=216.73.157.142#@appsooner کانال تلگرام 🕊️
-hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#🩵+@Azarakhsh_Proxy+🩷
+hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obfs=salamander&obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&insecure=0&sni=216.73.157.142#@appsooner Ъ©Ш§ЩҶШ§Щ„ ШӘЩ„ЪҜШұШ§Щ… рҹ•ҠпёҸ
+hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#рҹ©ө+@Azarakhsh_Proxy+рҹ©·
 hysteria2://Telegram-vpnjey@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
-hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple | ViP ⚡
+hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple | ViP вҡЎ
 hysteria2://Telegram:vpnjey@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VPNJEY@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VPNJEy@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
@@ -22,13 +22,13 @@ hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=t
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=0&sni=api.kermanshahi.org#@KAFING_2
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=1&sni=api.kermanshahi.org#@KAFING_2
 hysteria2://capadm402393c2:nAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8444/?insecure=1&obfs=salamander&obfs-password=rmPifBmgj3g17UcS&sni=vpn.local#@V2rayNPVTConfig
-hysteria2://capadm402393c2:nAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8444/?insecure=1&obfs=salamander&obfs-password=rmPifBmgj3g17UcS&sni=vpn.local#✅4@oneclickvpnkeys
+hysteria2://capadm402393c2:nAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8444/?insecure=1&obfs=salamander&obfs-password=rmPifBmgj3g17UcS&sni=vpn.local#вң…4@oneclickvpnkeys
 hysteria2://capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444/?insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb&sni=vpn.local#@V2rayNPVTConfig
-hysteria2://capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444/?insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb&sni=vpn.local#✅11@oneclickvpnkeys
-hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8444/?insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&sni=vpn.local#✅45@oneclickvpnkeys
+hysteria2://capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444/?insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb&sni=vpn.local#вң…11@oneclickvpnkeys
+hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8444/?insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&sni=vpn.local#вң…45@oneclickvpnkeys
 hysteria2://capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444/?insecure=1&obfs=salamander&obfs-password=4ZK10qYjPHLxpNwQ&sni=vpn.local#@V2rayNPVTConfig
-hysteria2://capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444/?insecure=1&obfs=salamander&obfs-password=4ZK10qYjPHLxpNwQ&sni=vpn.local#✅8@oneclickvpnkeys
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?security=tls&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&insecure=0&sni=nas.aizhzo.com#@ConfigV2RayNG 🇭🇰
+hysteria2://capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444/?insecure=1&obfs=salamander&obfs-password=4ZK10qYjPHLxpNwQ&sni=vpn.local#вң…8@oneclickvpnkeys
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?security=tls&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&insecure=0&sni=nas.aizhzo.com#@ConfigV2RayNG рҹҮӯрҹҮ°
 hysteria2://ePPsH1bMFD@23.141.172.229:50541?insecure=1&sni=is1-ssl.mzstatic.com#@VPsave
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=chrome#@OutlineReleasedKey
 hysteria2://mcfnc10qzs0jt5g5@mahan.drag0n.ir:29571?sni=mahan.drag0n.ir&insecure=1&ech=AGL+DQBeAAAgACBq70YxmbmCPzMreKXVCRMdGRu89eJldnb58ui1xmfOIQAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADAA9tYWhhbi5kcmFnMG4uaXIAAA==&obfs=salamander&obfs-password=yrv38qwan34ik795#Channel : @Daily_Configs

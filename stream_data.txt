@@ -1,13 +1,13 @@
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#@confiig_hub
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#Telegram:@v2rayng3
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#@EXPRESSVPN_420
-hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obfs=salamander&obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&insecure=0&sni=216.73.157.142#@appsooner کانال تلگرام 🕊️
+hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obfs=salamander&obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&insecure=0&sni=216.73.157.142#@appsooner ع©ط§ظ†ط§ظ„ طھظ„ع¯ط±ط§ظ… ًں•ٹï¸ڈ
 hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#@OutlineReleasedKey
-hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#🩵+@Azarakhsh_Proxy+🩷
-hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&alpn=h3&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#🔰 @prrofile_purple (تلگرام)
+hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#ًں©µ+@Azarakhsh_Proxy+ًں©·
+hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&alpn=h3&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#ًں”° @prrofile_purple (طھظ„ع¯ط±ط§ظ…)
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#@vmesskhodam
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#configraygan-11
-hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple | ViP ⚡
+hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple | ViP âڑ،
 hysteria2://VPNJEy@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VPNJEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VPNJey@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey

@@ -1,5 +1,3 @@
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000,20000-30000/?insecure=1&obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#%E2%AD%9595@oneclickvpnkeys
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?insecure=1&sni=bing.com#%F0%9F%93%9796@oneclickvpnkeys
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#برای اتصال دائمی جوین شو🎐 TelegramID ⌲Express_freevpn 🪩
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&obfs=salamander&alpn=h3&obfs-password=eqzkfwjlso4xl4dn&insecure=0&sni=dl.shayanshopsoftnew.ir# @VConfing
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&obfs=salamander&alpn=h3&obfs-password=eqzkfwjlso4xl4dn&insecure=0&sni=dl.shayanshopsoftnew.ir# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
